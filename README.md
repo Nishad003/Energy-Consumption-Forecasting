@@ -33,7 +33,7 @@ For this forecasting project, the following tools and libraries were used:
 - **Jupyter Notebook:** Interactive analysis and experimentation  
 
 ---
-
+```
 ## Project Structure
 ├── Data Processing & EDA.ipynb
 │
@@ -51,7 +51,7 @@ For this forecasting project, the following tools and libraries were used:
 │ └──prediction.csv
 │
 └── README.md
-
+```
 
 ---
 
